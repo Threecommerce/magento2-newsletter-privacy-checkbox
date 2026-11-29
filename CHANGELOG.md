@@ -5,6 +5,11 @@ Tutte le modifiche rilevanti a questo modulo sono documentate in questo file.
 Il formato è basato su [Keep a Changelog](https://keepachangelog.com/it/1.0.0/)
 e il progetto aderisce al [Versionamento Semantico](https://semver.org/lang/it/).
 
+## [1.2.5] - 2026-11-29
+
+### Corretto
+- Template del form newsletter nel footer (Luma): testi, URL e attributi passano dall'escaper di Magento (Code Sniffer Adobe Marketplace senza errori).
+
 ## [1.2.4] - 2026-11-18
 
 ### Modificato
